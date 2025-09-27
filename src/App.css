@@ -1,0 +1,43 @@
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Footer */
+.footer {
+  background: var(--green-dark);
+  color: var(--off-white);
+  padding: 2rem 0;
+  margin-top: auto;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1rem;
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.footer-col h4 {
+  margin: 0 0 0.6rem;
+  color: var(--green-light);
+}
+
+.footer a {
+  color: var(--off-white);
+  text-decoration: none;
+  display: block;
+  margin-bottom: 0.45rem;
+}
+
+.footer a:hover {
+  color: var(--green-light);
+}
+
+.footer .small {
+  margin-top: 1rem;
+  color: rgba(255, 255, 240, 0.9);
+}
